@@ -1,0 +1,17 @@
+name: GodCages
+version: 1.0.0
+main: pl.godcages.GodCagesPlugin
+api-version: '1.20'
+description: Klatki bogow - pojedynki w zamknietych arenach
+commands:
+  cage:
+    description: Panel klatek bogow
+    aliases: [klatka, klatki, godcage]
+    usage: /cage [wand|list|open <id>|reload]
+permissions:
+  godcages.admin:
+    description: Zarzadzanie klatkami (GUI, rozdzka, komendy)
+    default: op
+  godcages.bypass:
+    description: Ignoruje klatki (nie jest do nich wciagany ani w nich zamykany)
+    default: false

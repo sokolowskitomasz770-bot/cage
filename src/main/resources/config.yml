@@ -1,0 +1,25 @@
+# ===== GodCages =====
+# Placeholdery: %name% (np. Zeusa), %NAME% (ZEUSA), %color% (kolor boga)
+
+# Gracz, ktory wyjdzie z serwera w trakcie walki, ginie (przeciwnik wygrywa)
+punish-quit: true
+
+# Czasteczki granicy klatki (nazwa z org.bukkit.Particle)
+border-particle: END_ROD
+
+messages:
+  prefix: "&8[&6Klatki&8] &7"
+  title: "%color%&lKLATKA %NAME%"
+  subtitle: "&7Jesteś w klatce %color%%name%&7!"
+  locked-chat: "&7Jesteś w klatce %color%%name%&7! Wyjdziesz dopiero, gdy zabijesz przeciwnika."
+  actionbar-idle: "%color%Jesteś w klatce %name% &8| &7czekasz na przeciwnika"
+  actionbar-locked: "%color%Jesteś w klatce %name% &8| &7walcz do końca!"
+  open-title: "&a&lKLATKA OTWARTA"
+  open-subtitle: "&7Możesz opuścić klatkę %color%%name%"
+  open-chat: "&aKlatka %color%%name% &ajest otwarta - możesz wyjść."
+  cannot-leave: "&cNie możesz opuścić klatki - najpierw zabij przeciwnika!"
+  cage-closed: "&cTa klatka jest zamknięta - trwa walka!"
+  no-commands: "&cNie możesz używać komend w klatce!"
+  no-teleport: "&cNie możesz się teleportować z klatki!"
+  no-place: "&cStawianie bloków jest tu wyłączone."
+  no-break: "&cNie możesz niszczyć tego bloku."
